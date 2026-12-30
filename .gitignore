@@ -1,0 +1,7 @@
+clave.jks
+*.jks
+*.keystore
+*.idsig
+android/build/
+__pycache__/
+*.pyc

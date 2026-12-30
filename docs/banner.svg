@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="[][INTERNET][][USB][] BY [][BECKETT][][ELL][]">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1c27"/>
+      <stop offset="1" stop-color="#07131b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#g)"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#fced0a"/>
+  <rect x="0" y="314" width="1200" height="6" fill="#00d9ee"/>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="600" y="150" font-size="84" fill="#ffffff"><tspan fill="#00d9ee">[][</tspan>INTERNET<tspan fill="#00d9ee">][][</tspan>USB<tspan fill="#00d9ee">][]</tspan></text>
+    <text x="600" y="206" font-size="30" fill="#a9c3cc"><tspan>BY</tspan><tspan dx="12" fill="#00d9ee">[][</tspan><tspan fill="#ffffff">BECKETT</tspan><tspan fill="#00d9ee">][][</tspan><tspan fill="#ffffff">ELL</tspan><tspan fill="#00d9ee">][]</tspan></text>
+    <text x="600" y="262" font-size="22" font-weight="500" fill="#a9c3cc">El internet de tu PC en tu Android, por cable USB · sin wifi · sin root</text>
+  </g>
+</svg>
